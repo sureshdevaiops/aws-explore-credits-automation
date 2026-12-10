@@ -1,0 +1,4 @@
+config.env
+.terraform/
+*.tfstate*
+*.zip
