@@ -1,0 +1,9 @@
+output "lambda_function_name"     { value = module.lambda.function_name }
+output "lambda_url"               { value = module.lambda.url }
+output "dynamodb_table"           { value = module.dynamodb.name }
+output "rds_identifier"           { value = module.rds.identifier }
+output "amplify_app_id"           { value = module.amplify.app_id }
+output "amplify_branch"           { value = module.amplify.branch_name }
+output "amplify_default_domain"   { value = module.amplify.default_domain }
+output "reaper_schedule_name"     { value = module.reaper.schedule_name }
+output "reaper_fires_at_utc"      { value = module.reaper.fires_at }
